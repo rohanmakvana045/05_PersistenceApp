@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.persistenceapp-debug-31:/layout_activity_login.xml.flat",
+        "source": "com.example.persistenceapp-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.persistenceapp-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.persistenceapp-main-33:/layout/activity_main.xml"
+    }
+]

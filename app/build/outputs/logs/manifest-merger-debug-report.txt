@@ -1,0 +1,292 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:2:1-25:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/mann/.gradle/caches/transforms-4/704e9a25f77930c67accf999a90e947b/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/mann/.gradle/caches/transforms-4/b09cf1402c6ffc3431a492c139f0220f/transformed/constraintlayout-2.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mann/.gradle/caches/transforms-4/1392624f51456b589a8059a967db6877/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mann/.gradle/caches/transforms-4/c66aeb75c2fe80d93ff81711a9bfb6eb/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mann/.gradle/caches/transforms-4/586dff51913976525076e702a8e67a24/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa3875d5f3fdaa59bec29546b73fd/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mann/.gradle/caches/transforms-4/dcc2cbc5c7fa4b46d0245434ffdf8a77/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/mann/.gradle/caches/transforms-4/d98cc32412c972000296596f3c57fe0e/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mann/.gradle/caches/transforms-4/1456627af22bdcccaf89b19d4665bd89/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mann/.gradle/caches/transforms-4/28eec5e03800275fd608f8aed53f5b9a/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/mann/.gradle/caches/transforms-4/5d8e3ba6375d36ec8b88745e113ee28d/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mann/.gradle/caches/transforms-4/92ef6bc20e1f86de518cfb0dfecbc31f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mann/.gradle/caches/transforms-4/b3afd926551c1305d62494cf9666f8ac/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mann/.gradle/caches/transforms-4/bb99f86b9b8440f4d04c742ee3ef7756/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mann/.gradle/caches/transforms-4/13d786912f4626a7dac5ec8236b0f67b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/mann/.gradle/caches/transforms-4/88890c64d5cd1759df2a312fdb81abd9/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mann/.gradle/caches/transforms-4/27436b125f662487917c4574a910cfc3/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/mann/.gradle/caches/transforms-4/e4ac3e82aa69c41312f689fa236e011a/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/mann/.gradle/caches/transforms-4/36cb2a14607507267298889e4b10ae1a/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mann/.gradle/caches/transforms-4/87d053cf751da988ef62364fb39afc3b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mann/.gradle/caches/transforms-4/10ea8476fd442d7168e297411668dbae/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mann/.gradle/caches/transforms-4/8be6219f641e942c5417b8e022fdc5aa/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mann/.gradle/caches/transforms-4/c8b3c52805691418073fc3a18b2744e5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mann/.gradle/caches/transforms-4/4b1384d2d5bbf6102754adeb849f2d85/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mann/.gradle/caches/transforms-4/abcd644f014eb377e1d9898c7f317e83/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mann/.gradle/caches/transforms-4/f4cda79bdaac6e706034fc96dd6c3340/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mann/.gradle/caches/transforms-4/132ceec8fb03aa926776691f8f359242/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mann/.gradle/caches/transforms-4/d9f1bd9255f556a40bcac9616b141265/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mann/.gradle/caches/transforms-4/a7c5b7f371409744d872b0970a98dddd/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mann/.gradle/caches/transforms-4/afb079d06f13343e323f1dad810b71a9/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mann/.gradle/caches/transforms-4/7b5df40aad62dbf9a3727f339dcb69ff/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa1688f7878d48cc85d97e4cad967/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mann/.gradle/caches/transforms-4/27a8719a716f658ad628aaa88557e753/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mann/.gradle/caches/transforms-4/e70e35638a073b3e151af48308577c7e/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mann/.gradle/caches/transforms-4/eefac9a1873fdb6b41a7cb77e182450c/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/mann/.gradle/caches/transforms-4/a169aacbc7c6cef234cffdf39ce88124/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:3:5-24:19
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:3:5-24:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/mann/.gradle/caches/transforms-4/704e9a25f77930c67accf999a90e947b/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/mann/.gradle/caches/transforms-4/704e9a25f77930c67accf999a90e947b/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/mann/.gradle/caches/transforms-4/b09cf1402c6ffc3431a492c139f0220f/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/mann/.gradle/caches/transforms-4/b09cf1402c6ffc3431a492c139f0220f/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mann/.gradle/caches/transforms-4/7b5df40aad62dbf9a3727f339dcb69ff/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mann/.gradle/caches/transforms-4/7b5df40aad62dbf9a3727f339dcb69ff/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:8:9-35
+	android:label
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:6:9-54
+	android:roundIcon
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:7:9-63
+	android:icon
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:5:9-58
+	android:allowBackup
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:9:9-44
+activity#com.example.persistenceapp.LoginActivity
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:11:9-18:20
+	android:exported
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:13:13-36
+	android:name
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:12:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:15:17-69
+	android:name
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:16:27-74
+activity#com.example.persistenceapp.MainActivity
+ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:20:9-22:40
+	android:exported
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:22:13-37
+	android:name
+		ADDED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml:21:13-41
+uses-sdk
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/mann/.gradle/caches/transforms-4/704e9a25f77930c67accf999a90e947b/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/mann/.gradle/caches/transforms-4/704e9a25f77930c67accf999a90e947b/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/mann/.gradle/caches/transforms-4/b09cf1402c6ffc3431a492c139f0220f/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/mann/.gradle/caches/transforms-4/b09cf1402c6ffc3431a492c139f0220f/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mann/.gradle/caches/transforms-4/1392624f51456b589a8059a967db6877/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mann/.gradle/caches/transforms-4/1392624f51456b589a8059a967db6877/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mann/.gradle/caches/transforms-4/c66aeb75c2fe80d93ff81711a9bfb6eb/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mann/.gradle/caches/transforms-4/c66aeb75c2fe80d93ff81711a9bfb6eb/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mann/.gradle/caches/transforms-4/586dff51913976525076e702a8e67a24/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mann/.gradle/caches/transforms-4/586dff51913976525076e702a8e67a24/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa3875d5f3fdaa59bec29546b73fd/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa3875d5f3fdaa59bec29546b73fd/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mann/.gradle/caches/transforms-4/dcc2cbc5c7fa4b46d0245434ffdf8a77/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mann/.gradle/caches/transforms-4/dcc2cbc5c7fa4b46d0245434ffdf8a77/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/mann/.gradle/caches/transforms-4/d98cc32412c972000296596f3c57fe0e/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/mann/.gradle/caches/transforms-4/d98cc32412c972000296596f3c57fe0e/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mann/.gradle/caches/transforms-4/1456627af22bdcccaf89b19d4665bd89/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mann/.gradle/caches/transforms-4/1456627af22bdcccaf89b19d4665bd89/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mann/.gradle/caches/transforms-4/28eec5e03800275fd608f8aed53f5b9a/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mann/.gradle/caches/transforms-4/28eec5e03800275fd608f8aed53f5b9a/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/mann/.gradle/caches/transforms-4/5d8e3ba6375d36ec8b88745e113ee28d/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/mann/.gradle/caches/transforms-4/5d8e3ba6375d36ec8b88745e113ee28d/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mann/.gradle/caches/transforms-4/92ef6bc20e1f86de518cfb0dfecbc31f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mann/.gradle/caches/transforms-4/92ef6bc20e1f86de518cfb0dfecbc31f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mann/.gradle/caches/transforms-4/b3afd926551c1305d62494cf9666f8ac/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mann/.gradle/caches/transforms-4/b3afd926551c1305d62494cf9666f8ac/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mann/.gradle/caches/transforms-4/bb99f86b9b8440f4d04c742ee3ef7756/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mann/.gradle/caches/transforms-4/bb99f86b9b8440f4d04c742ee3ef7756/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mann/.gradle/caches/transforms-4/13d786912f4626a7dac5ec8236b0f67b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mann/.gradle/caches/transforms-4/13d786912f4626a7dac5ec8236b0f67b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mann/.gradle/caches/transforms-4/88890c64d5cd1759df2a312fdb81abd9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mann/.gradle/caches/transforms-4/88890c64d5cd1759df2a312fdb81abd9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mann/.gradle/caches/transforms-4/27436b125f662487917c4574a910cfc3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mann/.gradle/caches/transforms-4/27436b125f662487917c4574a910cfc3/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/mann/.gradle/caches/transforms-4/e4ac3e82aa69c41312f689fa236e011a/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/mann/.gradle/caches/transforms-4/e4ac3e82aa69c41312f689fa236e011a/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/mann/.gradle/caches/transforms-4/36cb2a14607507267298889e4b10ae1a/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/mann/.gradle/caches/transforms-4/36cb2a14607507267298889e4b10ae1a/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mann/.gradle/caches/transforms-4/87d053cf751da988ef62364fb39afc3b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mann/.gradle/caches/transforms-4/87d053cf751da988ef62364fb39afc3b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mann/.gradle/caches/transforms-4/10ea8476fd442d7168e297411668dbae/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mann/.gradle/caches/transforms-4/10ea8476fd442d7168e297411668dbae/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mann/.gradle/caches/transforms-4/8be6219f641e942c5417b8e022fdc5aa/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mann/.gradle/caches/transforms-4/8be6219f641e942c5417b8e022fdc5aa/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mann/.gradle/caches/transforms-4/c8b3c52805691418073fc3a18b2744e5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mann/.gradle/caches/transforms-4/c8b3c52805691418073fc3a18b2744e5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mann/.gradle/caches/transforms-4/4b1384d2d5bbf6102754adeb849f2d85/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mann/.gradle/caches/transforms-4/4b1384d2d5bbf6102754adeb849f2d85/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mann/.gradle/caches/transforms-4/abcd644f014eb377e1d9898c7f317e83/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mann/.gradle/caches/transforms-4/abcd644f014eb377e1d9898c7f317e83/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mann/.gradle/caches/transforms-4/f4cda79bdaac6e706034fc96dd6c3340/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mann/.gradle/caches/transforms-4/f4cda79bdaac6e706034fc96dd6c3340/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mann/.gradle/caches/transforms-4/132ceec8fb03aa926776691f8f359242/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mann/.gradle/caches/transforms-4/132ceec8fb03aa926776691f8f359242/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mann/.gradle/caches/transforms-4/d9f1bd9255f556a40bcac9616b141265/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mann/.gradle/caches/transforms-4/d9f1bd9255f556a40bcac9616b141265/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mann/.gradle/caches/transforms-4/a7c5b7f371409744d872b0970a98dddd/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mann/.gradle/caches/transforms-4/a7c5b7f371409744d872b0970a98dddd/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mann/.gradle/caches/transforms-4/afb079d06f13343e323f1dad810b71a9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mann/.gradle/caches/transforms-4/afb079d06f13343e323f1dad810b71a9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mann/.gradle/caches/transforms-4/7b5df40aad62dbf9a3727f339dcb69ff/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mann/.gradle/caches/transforms-4/7b5df40aad62dbf9a3727f339dcb69ff/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa1688f7878d48cc85d97e4cad967/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mann/.gradle/caches/transforms-4/62aaa1688f7878d48cc85d97e4cad967/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mann/.gradle/caches/transforms-4/27a8719a716f658ad628aaa88557e753/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mann/.gradle/caches/transforms-4/27a8719a716f658ad628aaa88557e753/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mann/.gradle/caches/transforms-4/e70e35638a073b3e151af48308577c7e/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mann/.gradle/caches/transforms-4/e70e35638a073b3e151af48308577c7e/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mann/.gradle/caches/transforms-4/eefac9a1873fdb6b41a7cb77e182450c/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mann/.gradle/caches/transforms-4/eefac9a1873fdb6b41a7cb77e182450c/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mann/.gradle/caches/transforms-4/a169aacbc7c6cef234cffdf39ce88124/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mann/.gradle/caches/transforms-4/a169aacbc7c6cef234cffdf39ce88124/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mann/Documents/mpc/mpc_practical_android_learning-master/05_PersistenceApp/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mann/.gradle/caches/transforms-4/dad05d174674fab0ae0ebe497d39b9f6/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mann/.gradle/caches/transforms-4/0d1f4e76d144f26edd9ea3c047fac627/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.persistenceapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.persistenceapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mann/.gradle/caches/transforms-4/55bc61ad558067d00770399500f8d91b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mann/.gradle/caches/transforms-4/1c6a70ab3ef2d653489963d719d5fca7/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/mann/.gradle/caches/transforms-4/ba7c27d8eed28ccab4266879abd2d2c5/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

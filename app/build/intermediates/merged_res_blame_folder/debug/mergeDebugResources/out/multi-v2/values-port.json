@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.persistenceapp-mergeDebugResources-29:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/mann/.gradle/caches/transforms-4/c66aeb75c2fe80d93ff81711a9bfb6eb/transformed/appcompat-1.7.0/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color card_bg
+color error
+color primary
+color primary_dark
+color success
+color text_main
+color text_secondary
+color white
+id btn_add_task
+id btn_login
+id btn_logout
+id et_password
+id et_task_title
+id et_username
+id layout_preferences
+id layout_task_container
+id switch_theme
+id til_password
+id til_task_title
+id til_username
+id tv_hint
+id tv_tasks_title
+id tv_title
+id tv_welcome
+layout activity_login
+layout activity_main
+string app_name
+style Theme.MPCApp
